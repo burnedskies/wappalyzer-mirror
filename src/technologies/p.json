@@ -83,7 +83,16 @@
     },
     "cpe": "cpe:2.3:a:php:php:*:*:*:*:*:*:*:*",
     "description": "PHP is a server-side scripting language commonly used to build dynamic websites and web applications.",
-    "dom": "form[action*='login_process.php'], form[action*='assets/mail.php']",
+    "dom": {
+      "form[action*='login_process.php'], form[action*='assets/mail.php']": {
+        "exists": ""
+      },
+      "html:not(:has(base[href])) ul:has(a:is([href='index.php'], [href='./index.php'], [href^='./index.php?'])) a[href*='.php']": {
+        "attributes": {
+          "href": "^(?:\\./)?(?!index\\.php(?:[?#]|$))[\\w-]+\\.php(?:[?#]|$)"
+        }
+      }
+    },
     "headers": {
       "Server": "php/?([\\d.]+)?\\;version:\\1",
       "Set-Cookie": "PHPSESSID=",
@@ -3794,7 +3803,7 @@
     "cookies": {
       "PLAY_SESSION": ""
     },
-    "cpe": "cpe:2.3:a:playframework:play_framework:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:lightbend:play_framework:*:*:*:*:*:*:*:*",
     "icon": "Play.svg",
     "implies": "Scala",
     "website": "https://www.playframework.com"
@@ -6002,6 +6011,23 @@
     "scriptSrc": "//shopify\\.privy\\.com/",
     "website": "https://apps.shopify.com/privy"
   },
+  "Pro Cloudify": {
+    "cats": [
+      88
+    ],
+    "description": "Pro Cloudify is a web hosting provider offering shared, WordPress, and static website hosting.",
+    "headers": {
+      "hosting": "^Pro Cloudify$",
+      "x-powered-by": "^Pro Cloudify$"
+    },
+    "icon": "Pro Cloudify.png",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://procloudify.com"
+  },
   "ProProfs Quiz Maker": {
     "cats": [
       5
@@ -6578,6 +6604,25 @@
     "scripts": "app\\.proposify\\.com",
     "website": "https://www.proposify.com"
   },
+  "Prosopo Procaptcha": {
+    "cats": [
+      16
+    ],
+    "description": "Prosopo Procaptcha is an open-source CAPTCHA service that protects online forms from bots and automated abuse.",
+    "dom": "prosopo-procaptcha",
+    "icon": "Prosopo.svg",
+    "js": {
+      "procaptcha.render": ""
+    },
+    "oss": true,
+    "pricing": [
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": "^https?://js\\.prosopo\\.io/js/procaptcha\\.bundle(?:\\.iife)?\\.js(?:[?#]|$)",
+    "website": "https://prosopo.io/products/procaptcha/"
+  },
   "Prospa": {
     "cats": [
       91
@@ -6874,6 +6919,9 @@
       "React",
       "Laravel"
     ],
+    "js": {
+      "webpackChunkpterodactyl_panel": ""
+    },
     "oss": true,
     "website": "https://pterodactyl.io"
   },
@@ -7678,9 +7726,6 @@
     ],
     "cpe": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*",
     "description": "Python is a general-purpose programming language used for web development, automation, data, and scientific computing.",
-    "headers": {
-      "Server": "(?:^|\\s)Python(?:/([\\d.]+))?\\;version:\\1"
-    },
     "icon": "Python.svg",
     "website": "https://python.org"
   },

@@ -207,6 +207,28 @@
     "scriptSrc": "app\\.qoreai\\.com",
     "website": "https://www.qoreai.com"
   },
+  "Qorfechi": {
+    "cats": [
+      1
+    ],
+    "description": "Qorfechi is a hosted website builder and content management platform with online store, booking, and course modules.",
+    "headers": {
+      "X-Powered-By": "^QorfeChi$"
+    },
+    "icon": "Qorfechi.svg",
+    "js": {
+      "Qorfechi.platform": "^Qorfechi$"
+    },
+    "meta": {
+      "generator": "^QorfeChi$"
+    },
+    "pricing": [
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://qorfechi.com"
+  },
   "Qpien": {
     "cats": [
       52
@@ -607,7 +629,7 @@
     "cats": [
       6
     ],
-    "cpe": "cpe:2.3:a:opensolution:quick_cart:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:opensolution:quick.cart:*:*:*:*:*:*:*:*",
     "icon": "Quick.Cart.png",
     "meta": {
       "generator": "Quick\\.Cart(?: v([\\d.]+))?\\;version:\\1"

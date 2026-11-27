@@ -106,6 +106,20 @@
     "saas": true,
     "website": "https://fmgsuite.com"
   },
+  "FOWS AI": {
+    "cats": [
+      1
+    ],
+    "description": "FOWS AI is a hosted website builder and content management system with AI-assisted publishing.",
+    "dom": "script[src='/fows-forms.js']",
+    "icon": "FOWS AI.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://www.fows.ai"
+  },
   "FUDforum": {
     "cats": [
       2

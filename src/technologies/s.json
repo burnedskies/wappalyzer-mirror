@@ -1695,6 +1695,20 @@
     "scriptSrc": "cdn-prod\\.scalefast\\.com/(?:.+\\.js\\?version=([\\d\\.]+))?\\;version:\\1",
     "website": "https://www.scalefast.com"
   },
+  "Scalingo": {
+    "cats": [
+      62
+    ],
+    "description": "Scalingo is a cloud platform for deploying and hosting web applications and databases.",
+    "icon": "Scalingo.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "payg"
+    ],
+    "url": "^https?://[a-z0-9-]+\\.osc-(?:secnum-)?fr1\\.scalingo\\.io(?::[0-9]+)?/",
+    "website": "https://scalingo.com"
+  },
   "ScanNet Webshop": {
     "cats": [
       6
@@ -1900,6 +1914,23 @@
     },
     "scriptSrc": "cdn.cxc.scorpion.direct",
     "website": "https://www.scorpion.co/"
+  },
+  "Scrapive": {
+    "cats": [
+      32
+    ],
+    "description": "Scrapive is an ecommerce marketing platform with product reviews, question-and-answer widgets, price history, social proof, and WhatsApp automation.",
+    "icon": "Scrapive.png",
+    "js": {
+      "__SCRAPIVE_EMBED__": "^true$"
+    },
+    "pricing": [
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": "^https?://scrapive\\.com/scrapive-embed\\.iife\\.js(?:\\?|$)",
+    "website": "https://scrapive.com"
   },
   "Screets": {
     "cats": [
@@ -2309,6 +2340,18 @@
     "saas": true,
     "scriptSrc": "\\.segmate\\.io/",
     "website": "https://segmateapp.com"
+  },
+  "Segmage": {
+    "cats": [
+      97
+    ],
+    "description": "Segmage is a customer data platform that unifies customer profiles and automates personalized marketing across channels.",
+    "icon": "Segmage.svg",
+    "js": {
+      "Segmage.0.1": "^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$"
+    },
+    "saas": true,
+    "website": "https://segmage.com"
   },
   "Segmanta": {
     "cats": [
@@ -3174,6 +3217,17 @@
     "saas": true,
     "scriptSrc": "cdn\\.seon\\.io/",
     "website": "https://seon.io"
+  },
+  "SepehrCloud": {
+    "cats": [
+      31
+    ],
+    "description": "SepehrCloud is the content delivery network used by Sepehr's hosted storefronts.",
+    "headers": {
+      "Server": "^SepehrCloud$"
+    },
+    "icon": "SepehrCloud.png",
+    "website": "https://sepehrcc.com"
   },
   "Sepid": {
     "cats": [
@@ -4091,6 +4145,21 @@
     ],
     "saas": true,
     "website": "https://www.shopfactory.com"
+  },
+  "ShopFast": {
+    "cats": [
+      6
+    ],
+    "description": "ShopFast is a hosted ecommerce platform for selling digital products with customizable storefronts and automatic delivery.",
+    "dom": "html:has(meta[name='sf:page-type']) script#sf-skeletons[type='application/json']",
+    "icon": "ShopFast.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "freemium"
+    ],
+    "saas": true,
+    "website": "https://shopfa.st"
   },
   "ShopGate": {
     "cats": [
@@ -6775,6 +6844,15 @@
     "scriptSrc": "\\.sketchanet\\.com/",
     "website": "https://www.sketchanet.com/"
   },
+  "Skiko": {
+    "cats": [
+      25
+    ],
+    "description": "Skiko provides Kotlin bindings for the Skia graphics library and manages rendering contexts on the web and other platforms.",
+    "oss": true,
+    "scripts": "org_jetbrains_skiko_node_RenderNodeContextKt_RenderNodeContext_1nMake\\s*:\\s*\\(\\)\\s*=>",
+    "website": "https://github.com/JetBrains/skiko"
+  },
   "Skilldo": {
     "cats": [
       1
@@ -7997,6 +8075,38 @@
     "scriptSrc": "account\\.snatchbot\\.me",
     "scripts": "account\\.snatchbot\\.me",
     "website": "https://snatchbot.me"
+  },
+  "Snazzy Maps": {
+    "cats": [
+      35
+    ],
+    "description": "Snazzy Maps is a service for creating, sharing, and embedding styled Google Maps.",
+    "dom": {
+      "iframe[src]": {
+        "attributes": {
+          "src": "^(?:https?:)?//(?:www\\.)?snazzymaps\\.com/embed/\\d+(?:[/?#]|$)"
+        }
+      }
+    },
+    "icon": "Snazzy Maps.svg",
+    "website": "https://snazzymaps.com"
+  },
+  "Snazzy Maps for WordPress": {
+    "cats": [
+      35,
+      87
+    ],
+    "cpe": "cpe:2.3:a:atmist:snazzy_maps:*:*:*:*:*:wordpress:*:*",
+    "description": "Snazzy Maps for WordPress applies styles to existing Google Maps on WordPress websites.",
+    "icon": "Snazzy Maps.svg",
+    "implies": "Snazzy Maps",
+    "js": {
+      "SnazzyDataForSnazzyMaps.json": "^\\s*\\["
+    },
+    "oss": true,
+    "requires": "WordPress",
+    "scriptSrc": "/wp-content/(?:[^/]+/)*plugins/snazzy-maps/snazzymaps(?:-[a-f0-9]+)?\\.js(?:[?#]|$)",
+    "website": "https://snazzymaps.com/plugins/wordpress"
   },
   "SniffURL": {
     "cats": [
@@ -11671,6 +11781,7 @@
     "cats": [
       1
     ],
+    "cpe": "cpe:2.3:a:intelliants:subrion:*:*:*:*:*:*:*:*",
     "headers": {
       "X-Powered-CMS": "Subrion CMS"
     },

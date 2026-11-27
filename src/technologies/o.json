@@ -546,6 +546,25 @@
     "saas": true,
     "website": "https://www.okendo.io"
   },
+  "Okito Cookie Consent": {
+    "cats": [
+      67
+    ],
+    "description": "Okito Cookie Consent is a consent management platform with customizable cookie banners, preference controls, cookie scanning, and consent records.",
+    "dom": "#okito-consent-root[data-okito-cmp='true']",
+    "icon": "Okito.svg",
+    "js": {
+      "OkitoCMP.getConsent": ""
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://okito.com"
+  },
   "Okta": {
     "cats": [
       69
@@ -617,6 +636,23 @@
     ],
     "saas": true,
     "website": "https://www.oleoshop.com"
+  },
+  "Olimpia": {
+    "cats": [
+      62
+    ],
+    "description": "Olimpia is a cloud platform for deploying web applications, databases, and object storage.",
+    "headers": {
+      "x-olimpia": "^1$"
+    },
+    "icon": "Olimpia.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "payg"
+    ],
+    "saas": true,
+    "website": "https://olimpia.dev"
   },
   "Olvy": {
     "cats": [

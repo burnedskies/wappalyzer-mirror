@@ -443,6 +443,7 @@
     "cookies": {
       "merchello": "\\;version:7"
     },
+    "cpe": "cpe:2.3:a:umbraco:umbraco_cms:*:*:*:*:*:*:*:*",
     "description": "Umbraco is an open-source Microsoft ASP.",
     "dom": [
       "script[src*='/UmbracoForms/']",

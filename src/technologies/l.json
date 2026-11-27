@@ -1573,6 +1573,7 @@
       21,
       87
     ],
+    "cpe": "cpe:2.3:a:lifterlms:lifterlms:*:*:*:*:*:wordpress:*:*",
     "description": "LifterLMS is a learning management system plugin for WordPress.",
     "dom": "link#lifterlms-styles-css",
     "icon": "LifterLMS.svg",

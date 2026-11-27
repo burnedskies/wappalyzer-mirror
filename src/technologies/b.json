@@ -1814,6 +1814,7 @@
     "cookies": {
       "_greenlight-3_0_session": ""
     },
+    "cpe": "cpe:2.3:a:bigbluebutton:bigbluebutton:*:*:*:*:*:*:*:*",
     "description": "BigBlueButton is an open-source virtual classroom and web conferencing platform for online teaching and collaboration.",
     "dom": "meta[property='og:title'][content='BigBlueButton']",
     "oss": true,
@@ -3334,7 +3335,7 @@
     "cats": [
       1
     ],
-    "cpe": "cpe:2.3:a:bolt:bolt:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:boltcms:bolt:*:*:*:*:*:*:*:*",
     "description": "Bolt is an open-source content management system (CMS) focused on simplicity and flexibility for developers building and managing websites and web applications.",
     "icon": "Bolt CMS.svg",
     "implies": "PHP",
@@ -4569,24 +4570,6 @@
     },
     "saas": true,
     "website": "https://www.brandnamic.com"
-  },
-  "Brandquiz": {
-    "cats": [
-      73
-    ],
-    "description": "Brandquiz is a platform for creating quizzes and surveys to capture leads, collect feedback, and engage audiences.",
-    "icon": "Brandquiz.svg",
-    "js": {
-      "brandquizEmbed": ""
-    },
-    "pricing": [
-      "mid",
-      "recurring",
-      "poa"
-    ],
-    "saas": true,
-    "scriptSrc": "app\\.brandquiz\\.io",
-    "website": "https://www.brandquiz.io"
   },
   "Braze": {
     "cats": [

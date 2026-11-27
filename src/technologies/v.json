@@ -882,7 +882,7 @@
     "scriptSrc": "us-content\\.vergic\\.com/",
     "website": "https://www.vergic.com"
   },
-  "Verificado": {
+  "Verificado.ai": {
     "cats": [
       90
     ],
@@ -1951,6 +1951,7 @@
     "cats": [
       87
     ],
+    "cpe": "cpe:2.3:a:visualportfolio:visual_portfolio\\,_photo_gallery_\\&_post_grid:*:*:*:*:*:wordpress:*:*",
     "description": "Visual Portfolio is a plugin with a set of features, designed to help you create galleries that effectively display your creative projects.",
     "icon": "Visual Portfolio.svg",
     "js": {
@@ -2558,6 +2559,9 @@
       },
       ".vue-app, link[href*='docsify/themes/vue.css'], meta[data-vue-meta], div[class*='vue-scroll-picker-group'] > div[class*='vue-scroll-picker'], div[class*='Vue-Toastification__container']": {
         "exists": ""
+      },
+      "script[type='importmap']": {
+        "text": "\"vue\"\\s*:\\s*\"https://cdnjs\\.cloudflare\\.com/ajax/libs/vue/(\\d+\\.\\d+\\.\\d+)/vue(?:\\.runtime)?\\.esm-browser(?:\\.prod)?(?:\\.min)?\\.js(?:[?#][^\"\\s]*)?\"\\;confidence:0\\;version:\\1"
       }
     },
     "icon": "vue.svg",

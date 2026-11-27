@@ -804,6 +804,19 @@
     "saas": true,
     "website": "https://wake.tech/wake-commerce"
   },
+  "Wake Experience": {
+    "cats": [
+      53
+    ],
+    "description": "Wake Experience is a CRM marketing platform for customer data and automated multichannel campaigns.",
+    "icon": "Wake.svg",
+    "js": {
+      "WakeOnsitePlugin.create": ""
+    },
+    "saas": true,
+    "scriptSrc": "^https://onsite-plugin-xp\\.wake\\.tech/wake-onsite-plugin\\.umd\\.js(?:[?#]|$)",
+    "website": "https://wake.tech/wake-experience/"
+  },
   "Waku": {
     "cats": [
       18
@@ -2288,6 +2301,9 @@
     "description": "Webx is a hosted ecommerce solution from Pakistan.",
     "dom": "div#divPowered > div > p > a[href*='.webx.pk']",
     "icon": "Webx.svg",
+    "meta": {
+      "generator": "^Webx Ecommerce$"
+    },
     "pricing": [
       "low",
       "recurring"
@@ -2484,7 +2500,7 @@
     "cookies": {
       "usces_cookie": ""
     },
-    "cpe": "cpe:2.3:a:welcart:welcart:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:welcart:welcart_e-commerce:*:*:*:*:*:wordpress:*:*",
     "description": "Welcart is a free ecommerce plugin for WordPress with top market share in Japan.",
     "dom": "link[href*='usces_default.css'],link[href*='usces_default.min.css']",
     "icon": "Welcart.svg",
@@ -4462,6 +4478,7 @@
     "cats": [
       87
     ],
+    "cpe": "cpe:2.3:a:gvectors:wpforo:*:*:*:*:*:wordpress:*:*",
     "description": "wpForo is a WordPress plugin for building discussion forums and online communities.",
     "dom": "link[href*='/wp-content/plugins/wpforo/'], script[src*='/wp-content/plugins/wpforo/']",
     "icon": "wpForo.png",

@@ -1101,6 +1101,25 @@
     "scriptSrc": "/wp-content/plugins/edwiser-bridge(?:-sso|-pro)?/public/assets/js/.+\\.js\\?ver=(\\d+(?:\\.\\d+)+)\\;version:\\1",
     "website": "https://edwiser.org"
   },
+  "Eekaam": {
+    "cats": [
+      6
+    ],
+    "description": "Eekaam is a hosted ecommerce platform for building and managing online stores.",
+    "icon": "Eekaam.svg",
+    "js": {
+      "Eekaam.shop": ".+"
+    },
+    "meta": {
+      "generator": "^Eekaam$"
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://eekaam.com"
+  },
   "Effiliation": {
     "cats": [
       71
@@ -1727,6 +1746,19 @@
     "saas": true,
     "scriptSrc": "embed\\.elromco\\.com/",
     "website": "https://www.elromco.com"
+  },
+  "EmDash": {
+    "cats": [
+      1
+    ],
+    "description": "EmDash is an open-source content management system built for Astro.",
+    "dom": "emdash-live-search[data-config] input.emdash-live-search-input[type='search']",
+    "headers": {
+      "Server-Timing": "(?:^|,\\s*)render;dur=\\d+;desc=\"Page render\",\\s*mw;dur=\\d+;desc=\"Total middleware\",\\s*db\\.total;dur=\\d+;desc=\"DB total\",\\s*db\\.count;dur=\\d+;desc=\"Query count\"(?:,|$)"
+    },
+    "icon": "EmDash.svg",
+    "oss": true,
+    "website": "https://emdashcms.com"
   },
   "EmailJS": {
     "cats": [
@@ -2625,7 +2657,7 @@
     "cats": [
       27
     ],
-    "cpe": "cpe:2.3:a:erlang:erlang%2fotp:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:erlang:erlang\\/otp:*:*:*:*:*:*:*:*",
     "description": "Erlang is a general-purpose, concurrent, functional programming language, and a garbage-collected runtime system.",
     "headers": {
       "Server": "Erlang( OTP/(?:[\\d.ABR-]+))?\\;version:\\1"
@@ -2915,6 +2947,23 @@
     "saas": true,
     "scriptSrc": "\\.etracker\\.com",
     "website": "https://www.etracker.com"
+  },
+  "Eturnity Solar Calculator": {
+    "cats": [
+      5
+    ],
+    "description": "Eturnity Solar Calculator is an embeddable tool that estimates solar energy production, installation costs, and the profitability of photovoltaic systems.",
+    "dom": {
+      "iframe[src]": {
+        "attributes": {
+          "src": "^https?://(?:rechner\\.eturnity\\.ch|solarrechner\\.eturnity\\.io)/[\\w-]+/(?:[?#]|$)"
+        }
+      }
+    },
+    "icon": "Eturnity.svg",
+    "saas": true,
+    "url": "^https?://(?:rechner\\.eturnity\\.ch|solarrechner\\.eturnity\\.io)/[\\w-]+/(?:[?#]|$)",
+    "website": "https://eturnity.com/eturnity-calculator"
   },
   "Euroweb": {
     "cats": [
@@ -3411,7 +3460,7 @@
       18,
       22
     ],
-    "cpe": "cpe:2.3:a:expressjs:express:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:openjsf:express:*:*:*:*:*:node.js:*:*",
     "description": "Express is a minimal web framework for building HTTP servers and APIs in Node.js.",
     "headers": {
       "X-Powered-By": "^Express(?:$|,)"
@@ -4162,6 +4211,19 @@
     "icon": "eucookie.svg",
     "scriptSrc": "eucookie\\.eu/public/gdpr-cookie-consent\\.js",
     "website": "https://www.eucookie.eu/"
+  },
+  "evoSeller": {
+    "cats": [
+      32
+    ],
+    "description": "evoSeller is a marketing automation platform that tracks storefront visits and connects customer activity with campaigns and cart recovery.",
+    "icon": "evoSeller.svg",
+    "js": {
+      "evoSeller.track": "^true$"
+    },
+    "saas": true,
+    "scriptSrc": "^https://api\\.evoseller\\.com/tracker\\.js\\?key=[a-f0-9]{32}(?:[&#]|$)",
+    "website": "https://evoseller.com"
   },
   "ewiz commerce": {
     "cats": [

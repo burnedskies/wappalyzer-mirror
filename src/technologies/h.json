@@ -6,6 +6,7 @@
     "cookies": {
       "h2o_casper": ""
     },
+    "cpe": "cpe:2.3:a:dena:h2o:*:*:*:*:*:*:*:*",
     "description": "H2O is a fast and secure HTTP/2 server written in C by Kazuho Oku.",
     "headers": {
       "Server": "^h2o(?:/)?([\\d\\.]+)?\\;version:\\1"
@@ -698,6 +699,27 @@
     "saas": true,
     "scriptSrc": "widget\\.gethearth\\.com",
     "website": "https://gethearth.com"
+  },
+  "Hearthis": {
+    "cats": [
+      5
+    ],
+    "description": "Hearthis is an audio sharing and streaming platform with embeddable players for tracks, playlists, profiles, and live streams.",
+    "dom": {
+      "iframe[src]": {
+        "attributes": {
+          "src": "^(?:https?:)?//hearthis\\.at/(?:embed/|set/[^/?#]+/embed/|[^/?#]+/live/embed/)"
+        }
+      }
+    },
+    "icon": "Hearthis.png",
+    "pricing": [
+      "low",
+      "recurring",
+      "freemium"
+    ],
+    "saas": true,
+    "website": "https://hearthis.at"
   },
   "Heartland Payment Systems": {
     "cats": [
@@ -2956,6 +2978,20 @@
     },
     "scriptSrc": "//hantana\\.org/widget",
     "website": "https://hantana.org/"
+  },
+  "headful": {
+    "cats": [
+      1
+    ],
+    "description": "headful is a hosted content management system that uses AI agents to build and maintain business websites.",
+    "dom": "[data-headful-page-binding] [data-headful-site-frame='true']",
+    "icon": "headful.png",
+    "pricing": [
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://headful.io",
+    "xhr": "^cache\\.headful\\.io$"
   },
   "hoolah": {
     "cats": [

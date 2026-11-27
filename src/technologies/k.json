@@ -16,6 +16,7 @@
     "cats": [
       19
     ],
+    "cpe": "cpe:2.3:a:joomlaworks:k2:*:*:*:*:*:joomla\\!:*:*",
     "description": "K2 is a content management extension for Joomla, developed by JoomlaWorks, that enhances Joomla's capabilities by providing features like rich content forms, nested categories, tags, comments, and more.",
     "icon": "K2.svg",
     "js": {
@@ -1051,7 +1052,7 @@
       29,
       25
     ],
-    "cpe": "cpe:2.3:a:elasticsearch:kibana:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:elastic:kibana:*:*:*:*:*:*:*:*",
     "description": "Kibana is an open-source data visualization dashboard for Elasticsearch.",
     "headers": {
       "kbn-name": "kibana",
@@ -2302,6 +2303,23 @@
     "saas": true,
     "website": "https://www.kopage.com"
   },
+  "Koral": {
+    "cats": [
+      76
+    ],
+    "description": "Koral is a visual discovery platform offering image search, product recommendations, and virtual try-on through embeddable widgets and APIs.",
+    "dom": "div#koral-widget",
+    "icon": "Koral.svg",
+    "js": {
+      "koralInitializeWidgets": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://koral.nu"
+  },
   "Kotisivukone": {
     "cats": [
       1
@@ -2477,6 +2495,16 @@
     "saas": true,
     "scriptSrc": "\\.prod\\.kulea\\.marketing/",
     "website": "https://kulea.ma"
+  },
+  "Kumo": {
+    "cats": [
+      66
+    ],
+    "description": "Kumo is Cloudflare's open-source React UI component library, with accessible components built on Base UI.",
+    "dom": "[data-kumo-component]",
+    "icon": "Kumo.svg",
+    "oss": true,
+    "website": "https://kumo-ui.com"
   },
   "Kundo": {
     "cats": [

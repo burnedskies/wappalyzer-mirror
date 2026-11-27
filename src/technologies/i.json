@@ -711,6 +711,26 @@
     "scriptSrc": "\\.immerss\\.live/",
     "website": "https://www.immerss.live"
   },
+  "Immomig": {
+    "cats": [
+      53,
+      1
+    ],
+    "description": "Immomig is real estate CRM and brokerage software with an integrated website content management system.",
+    "dom": {
+      "footer #footer_copyright": {
+        "text": "^(?:Software|Logiciel) Immomig® 2004-[0-9]{4} (?:by|par|von) IMMOMIG SA"
+      }
+    },
+    "icon": "Immomig.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.immomig.ch"
+  },
   "Immutable.js": {
     "cats": [
       59
@@ -1024,6 +1044,23 @@
     },
     "icon": "Includable.svg",
     "website": "https://includable.com"
+  },
+  "Inclusify": {
+    "cats": [
+      68
+    ],
+    "description": "Inclusify provides a website accessibility widget, automated audits, and compliance reports.",
+    "icon": "Inclusify.svg",
+    "js": {
+      "Inclusify.__inclusify": "^true$"
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://inclusifyapp.com"
   },
   "Incomaker": {
     "cats": [
@@ -1437,6 +1474,35 @@
     "scriptSrc": "script\\.inputflow\\.io",
     "website": "https://inputflow.com"
   },
+  "InsForge": {
+    "cats": [
+      47
+    ],
+    "description": "InsForge is an open-source backend platform that provides authentication, databases, storage, compute, and an AI gateway.",
+    "icon": "InsForge.svg",
+    "oss": true,
+    "pricing": [
+      "low",
+      "freemium",
+      "payg",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://insforge.dev",
+    "xhr": "^[a-z0-9]{8}\\.(?:us-east|eu-central)\\.insforge\\.app$"
+  },
+  "Inshop": {
+    "cats": [
+      6
+    ],
+    "description": "Inshop is a hosted ecommerce platform for building and managing online stores.",
+    "icon": "Inshop.svg",
+    "meta": {
+      "generator": "^Inshop$"
+    },
+    "saas": true,
+    "website": "https://www.myinshop.com"
+  },
   "Insider": {
     "cats": [
       97
@@ -1698,6 +1764,22 @@
       "heatmap-events-collector\\.instapage\\.com"
     ],
     "website": "https://instapage.com"
+  },
+  "Instatic": {
+    "cats": [
+      1
+    ],
+    "description": "Instatic is an open-source, self-hosted visual CMS and website builder that publishes static HTML and CSS.",
+    "dom": {
+      "head:has(link[rel='stylesheet'][href^='/_instatic/css/framework-']) > link[rel='stylesheet'][href^='/_instatic/css/style-']": {
+        "attributes": {
+          "href": "^/_instatic/css/style-[a-f0-9]+\\.css(?:\\?|$)"
+        }
+      }
+    },
+    "icon": "Instatic.svg",
+    "oss": true,
+    "website": "https://instatic.com"
   },
   "Instatus": {
     "cats": [
@@ -2499,11 +2581,14 @@
     "cats": [
       1
     ],
-    "description": "i-motor is a platform that enhances automotive dealer websites by providing, connected solutions to improve the online experience.",
+    "description": "iMotor is a website and inventory management platform for automotive dealerships.",
     "dom": "link[href*='.i-motor.com.au/']",
+    "headers": {
+      "X-Powered-By": "^iMotor$"
+    },
     "icon": "i-motor.svg",
     "saas": true,
-    "website": "https://www.i-motor.com.au"
+    "website": "https://www.imotor.com.au"
   },
   "iAdvize": {
     "cats": [
@@ -2915,6 +3000,29 @@
     ],
     "saas": true,
     "website": "https://www.insided.com"
+  },
+  "involve.me": {
+    "cats": [
+      73
+    ],
+    "description": "involve.me is a platform for creating interactive quizzes, surveys, forms, and calculators to collect and qualify leads.",
+    "icon": "involve.me.svg",
+    "js": {
+      "brandquiz.main_domain": "^involve\\.me$",
+      "brandquizEmbed": ""
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "^https?://app\\.brandquiz\\.io/",
+      "^https?://[a-z0-9-]+\\.involve\\.me/embed(?:[/?]|$)"
+    ],
+    "website": "https://www.involve.me"
   },
   "ip-api": {
     "cats": [

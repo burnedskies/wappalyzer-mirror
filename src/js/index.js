@@ -29,7 +29,11 @@ const expiry = 1000 * 60 * 60 * 48
 const maxHostnames = 100
 const maxPingUrls = 25
 const maxPingTechnologies = 25
-const maxExternalScriptChars = 100000
+const maxExternalScriptChars = 300000
+const maxExternalScripts = 50
+// Redistribute the previous 25 x 100,000 character allowance across bundles.
+const maxExternalScriptTotalChars = 2500000
+const externalScriptBudgets = new WeakMap()
 const persistDebounce = 1000
 const hostnameIgnoreList =
   /\b((local|dev(elop(ment)?)?|sandbox|stag(e|ing)?|preprod|production|preview|internal|test(ing)?|[^a-z]demo(shop)?|cache)[.-]|dev\d|localhost|((wappalyzer|google|bing|baidu|microsoft|duckduckgo|facebook|adobe|alibaba|aliexpress|instagram|twitter|x|reddit|yahoo|wikipedia|amazon|amazonaws|youtube|stackoverflow|github|stackexchange|w3schools|twitch)\.)|(brave|live|office|herokuapp|shopifyapps|shopifypreview)\.com|bit\.ly|business\.site|linktr\.ee|\.local|\.test|\.netlify\.app|ngrok|web\.archive\.org|zoom\.us|^([0-9.]+|[\d.]+)$|^([a-f0-9:]+:+)+[a-f0-9]+$)/
@@ -251,15 +255,31 @@ function getItemTypes(items) {
   return Object.keys(items).filter((type) => hasValues(items[type]))
 }
 
-async function fetchTextSnippet(url, maxChars = maxExternalScriptChars) {
+async function fetchTextSnippet(
+  url,
+  maxChars = maxExternalScriptChars,
+  budget = { remaining: maxChars }
+) {
+  if (budget.remaining <= 0) {
+    return ''
+  }
+
   const response = await fetch(url)
 
   if (!response.ok) {
     throw new Error(`Failed to fetch script: ${response.status} ${url}`)
   }
 
+  const take = (value, remaining) => {
+    const snippet = value.slice(0, Math.min(remaining, budget.remaining))
+
+    budget.remaining -= snippet.length
+
+    return snippet
+  }
+
   if (!response.body || !response.body.getReader) {
-    return (await response.text()).slice(0, maxChars)
+    return take(await response.text(), maxChars)
   }
 
   const reader = response.body.getReader()
@@ -267,17 +287,20 @@ async function fetchTextSnippet(url, maxChars = maxExternalScriptChars) {
   let text = ''
 
   try {
-    while (text.length < maxChars) {
+    while (text.length < maxChars && budget.remaining > 0) {
       const { done, value } = await reader.read()
 
       if (done) {
         break
       }
 
-      text += decoder.decode(value, { stream: true })
+      text += take(
+        decoder.decode(value, { stream: true }),
+        maxChars - text.length
+      )
     }
 
-    text += decoder.decode()
+    text += take(decoder.decode(), maxChars - text.length)
   } finally {
     reader.cancel().catch(() => {})
   }
@@ -1664,6 +1687,7 @@ const Driver = {
 
     const { hostname } = new URL(initiatorUrl)
     let analyzedScripts
+    let hostnameCache
 
     if (Driver.isTransientUrl(initiatorUrl, request.tabId, true)) {
       analyzedScripts = Driver.cache.tabScripts[request.tabId] =
@@ -1678,20 +1702,47 @@ const Driver = {
       }
 
       analyzedScripts = Driver.cache.hostnames[hostname].analyzedScripts
+      hostnameCache = Driver.cache.hostnames[hostname]
     }
 
     if (analyzedScripts.includes(request.url)) {
       return
     }
 
-    if (analyzedScripts.length >= 25) {
+    if (!externalScriptBudgets.has(analyzedScripts)) {
+      const remaining = hostnameCache?.scriptBudget?.remaining
+
+      externalScriptBudgets.set(analyzedScripts, {
+        remaining: Math.max(
+          0,
+          Math.min(
+            maxExternalScriptTotalChars,
+            Number.isFinite(remaining)
+              ? remaining
+              : maxExternalScriptTotalChars - analyzedScripts.length * 100000
+          )
+        ),
+      })
+    }
+
+    const budget = externalScriptBudgets.get(analyzedScripts)
+
+    if (hostnameCache) {
+      hostnameCache.scriptBudget = budget
+    }
+
+    if (analyzedScripts.length >= maxExternalScripts || budget.remaining <= 0) {
       return
     }
 
     analyzedScripts.push(request.url)
 
     try {
-      const scripts = await fetchTextSnippet(request.url)
+      const scripts = await fetchTextSnippet(
+        request.url,
+        maxExternalScriptChars,
+        budget
+      )
 
       Driver.onDetect(
         initiatorUrl,

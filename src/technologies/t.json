@@ -739,11 +739,6 @@
     "css": "--tw-(?:rotate|translate|skew|space-[xy]|divide-[xy]|text-opacity|border(?:-opacity|-style)|bg-opacity|scale|ring|blur|shadow|drop-shadow|backdrop|brightness|contrast|grayscale|hue-rotate|invert|opacity|saturate|sepia|font-weight|tracking|leading|duration|ease|content|gradient)",
     "description": "Tailwind CSS is a utility-first CSS framework for building custom user interfaces.",
     "dom": {
-      "body [class]": {
-        "attributes": {
-          "class": "(?:^|\\s)(?:(?:sm|md|lg|xl|2xl|hover|focus|active|visited|disabled|enabled|first|last|odd|even|required|valid|invalid|checked|empty|target|open|default|indeterminate|placeholder-shown|autofill|read-only|before|after|first-letter|first-line|marker|selection|file|backdrop|placeholder|dark|motion-safe|motion-reduce|portrait|landscape|print|contrast-more|contrast-less|focus-within|focus-visible|group-hover|group-focus|peer-hover|peer-focus):)*(?:text-(?:xs|sm|base|lg|xl)|(?:bg|from|via|to|text|border|ring)-[a-z]+-[0-9]{3}|rounded-(?:md|xl|2xl|3xl|full)|shadow-(?:md|xl|2xl|inner)|[a-z-]+-\\[[^\\]]+\\])(?:\\s|$)\\;confidence:50"
-        }
-      },
       "link[rel='stylesheet'][href*='.css']": {
         "attributes": {
           "href": "assets.*index\\.v(\\d+\\.\\d+\\.\\d+)\\.css\\;version:\\1"
@@ -4563,6 +4558,7 @@
       87,
       89
     ],
+    "cpe": "cpe:2.3:a:gtranslate:translate_wordpress_with_gtranslate:*:*:*:*:*:wordpress:*:*",
     "description": "Translate WordPress is a website translator plugin which can translate any website to any language automatically.",
     "icon": "GTranslate.svg",
     "requires": "WordPress",

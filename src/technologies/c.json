@@ -650,6 +650,27 @@
     "oss": true,
     "website": "https://cakephp.org"
   },
+  "Cal.com": {
+    "cats": [
+      72
+    ],
+    "description": "Cal.com is an appointment scheduling platform that provides booking pages and embeddable scheduling widgets.",
+    "dom": {
+      "script:not([src]):not([type]), script[type='text/javascript']:not([src])": {
+        "text": "\\}\\)\\(\\s*window\\s*,\\s*[\"']https://(?:app\\.)?cal\\.com/embed/embed\\.js[\"']\\s*,\\s*[\"']init[\"']\\s*\\)"
+      }
+    },
+    "icon": "Cal.com.svg",
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": "^https?://(?:app\\.)?cal\\.com/embed/embed\\.js(?:[?#]|$)",
+    "website": "https://cal.com"
+  },
   "Caldera Forms": {
     "cats": [
       87,
@@ -1652,6 +1673,24 @@
     "scriptSrc": "\\.cartera\\.com",
     "website": "https://www.cartera.com"
   },
+  "Cartface": {
+    "cats": [
+      6,
+      1
+    ],
+    "description": "Cartface is a hosted platform for building ecommerce stores and websites.",
+    "headers": {
+      "x-powered-by": "^Cartface$"
+    },
+    "js": {
+      "Cartface.platform": "^Cartface$"
+    },
+    "meta": {
+      "generator": "^Cartface$"
+    },
+    "saas": true,
+    "website": "https://cartface.com"
+  },
   "Cartful": {
     "cats": [
       76
@@ -2311,16 +2350,23 @@
     ],
     "cpe": "cpe:2.3:a:chamilo:chamilo_lms:*:*:*:*:*:*:*:*",
     "description": "Chamilo is an open-source learning management and collaboration system.",
-    "dom": "link[href*='chamilo.org/']",
+    "dom": {
+      "link[rel='help']": {
+        "attributes": {
+          "href": "^https?://(?:www\\.)?chamilo\\.org/chamilo-lms/?$"
+        }
+      }
+    },
     "headers": {
       "X-Powered-By": "Chamilo ([\\d.]+)\\;version:\\1"
     },
-    "icon": "Chamilo.png",
+    "icon": "Chamilo.svg",
     "implies": "PHP",
     "meta": {
-      "generator": "Chamilo ([\\d.]+)\\;version:\\1"
+      "generator": "^Chamilo(?: ([\\d.]+))?$\\;version:\\1"
     },
-    "website": "https://www.chamilo.org"
+    "oss": true,
+    "website": "https://chamilo.org"
   },
   "Channel.io": {
     "cats": [
@@ -5316,6 +5362,19 @@
     "scripts": "codetipi-",
     "website": "https://codetipi.com"
   },
+  "Codex": {
+    "cats": [
+      66
+    ],
+    "description": "Codex is the Wikimedia design system, providing Vue and CSS-only user interface components.",
+    "dom": [
+      ".cdx-button.cdx-button--weight-normal, .cdx-button.cdx-button--weight-primary, .cdx-button.cdx-button--weight-quiet, .cdx-button.cdx-button--fake-button",
+      ".cdx-text-input > input.cdx-text-input__input"
+    ],
+    "icon": "Codex.svg",
+    "oss": true,
+    "website": "https://doc.wikimedia.org/codex/latest/"
+  },
   "CoffeeCup": {
     "cats": [
       51
@@ -7304,6 +7363,7 @@
       67,
       87
     ],
+    "cpe": "cpe:2.3:a:hu-manity:cookie_notice_\\&_compliance_for_gdpr_\\/_ccpa:*:*:*:*:*:wordpress:*:*",
     "description": "Cookie Notice provides a simple.",
     "icon": "Cookie Notice.svg",
     "scriptSrc": "/wp-content/plugins/cookie-notice/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1",
@@ -7387,6 +7447,25 @@
       "cookiehub\\.net/.*\\.js"
     ],
     "website": "https://www.cookiehub.com"
+  },
+  "CookieOfficer": {
+    "cats": [
+      67
+    ],
+    "description": "CookieOfficer is a consent management platform with cookie scanning, script blocking, and consent logging.",
+    "icon": "CookieOfficer.svg",
+    "js": {
+      "__coConsent.open": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "freemium",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": "^https://cdn\\.cookieofficer\\.com/s/co-[a-z0-9]+\\.js(?:[?#]|$)",
+    "website": "https://cookieofficer.com"
   },
   "CookieTractor": {
     "cats": [

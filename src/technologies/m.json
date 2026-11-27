@@ -88,6 +88,7 @@
       "mdui.Drawer": ""
     },
     "oss": true,
+    "scriptSrc": "^https?://cdnjs\\.cloudflare\\.com/ajax/libs/mdui/(\\d+\\.\\d+\\.\\d+)/mdui(?:\\.(?:esm|global))?(?:\\.min)?\\.js(?:[?#]|$)\\;version:\\1",
     "scripts": "www\\.mdui\\.org",
     "website": "https://www.mdui.org"
   },
@@ -2105,11 +2106,25 @@
     "saas": true,
     "website": "https://about.mattermost.com"
   },
+  "Matterport": {
+    "cats": [
+      5
+    ],
+    "description": "Matterport hosts interactive 3D virtual tours that websites can embed in their pages.",
+    "dom": "iframe[src^='https://my.matterport.com/show/?m='], iframe[src^='//my.matterport.com/show/?m=']",
+    "icon": "Matterport.svg",
+    "pricing": [
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://matterport.com"
+  },
   "Mautic": {
     "cats": [
       32
     ],
-    "cpe": "cpe:2.3:a:mautic:mautic:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:acquia:mautic:*:*:*:*:*:*:*:*",
     "description": "Mautic is a free and open-source marketing automation tool for Content Management, Social Media, Email Marketing, and can be used for the integration of social networks, campaign management, forms, questionnaires, reports, etc.",
     "icon": "mautic.svg",
     "js": {
@@ -2276,6 +2291,23 @@
     "saas": true,
     "scriptSrc": "\\.mayson\\.app/assets/index-[A-Za-z0-9]+\\.js",
     "website": "https://mayson.dev"
+  },
+  "Maz UI": {
+    "cats": [
+      66
+    ],
+    "description": "Maz UI is an open-source library of UI components, themes, and tools for Vue and Nuxt applications.",
+    "dom": {
+      ".m-reset-css:is(.m-btn, .m-input, .m-select, .m-card)": {
+        "exists": ""
+      },
+      "style#maz-theme-css": {
+        "text": "--maz-primary\\s*:"
+      }
+    },
+    "icon": "Maz UI.svg",
+    "oss": true,
+    "website": "https://maz-ui.com"
   },
   "Mazeed+": {
     "cats": [
@@ -5331,6 +5363,13 @@
       1
     ],
     "cpe": "cpe:2.3:a:sixapart:movable_type:*:*:*:*:*:*:*:*",
+    "dom": {
+      "form[method='get']:has(input[name='search']) input[type='hidden'][name='IncludeBlogs']": {
+        "attributes": {
+          "value": "^[0-9]+(?:,[0-9]+)*$"
+        }
+      }
+    },
     "icon": "Movable Type.svg",
     "meta": {
       "generator": "Movable Type"

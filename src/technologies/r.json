@@ -52,7 +52,7 @@
     "cats": [
       4
     ],
-    "cpe": "cpe:2.3:a:dave_thomas:rdoc:*:*:*:*:*:*:*:*",
+    "cpe": "cpe:2.3:a:ruby-lang:rdoc:*:*:*:*:*:ruby:*:*",
     "description": "RDoc produces HTML and command-line documentation for Ruby projects.",
     "dom": "link[href*='rdoc-style.css']",
     "icon": "RDoc.png",
@@ -1204,7 +1204,10 @@
       "React.version": "^([\\d\\.]+)$\\;version:\\1",
       "ReactOnRails": "",
       "__REACT_ON_RAILS_EVENT_HANDLERS_RAN_ONCE__": "",
-      "__isReactFizzContext": ""
+      "__isReactFizzContext": "",
+      "__remixContext": "",
+      "__remixRouteModules": "",
+      "__remixRouter": ""
     },
     "meta": {
       "description": "^Web site created using create-react-app$",
@@ -1487,6 +1490,26 @@
     "saas": true,
     "scripts": "api\\.reaktion\\.com",
     "website": "https://reaktion.com"
+  },
+  "Real Cookie Banner": {
+    "cats": [
+      67,
+      87
+    ],
+    "description": "Real Cookie Banner is a WordPress plugin for managing cookie consent, blocking services before consent, and recording consent choices.",
+    "icon": "Real Cookie Banner.svg",
+    "js": {
+      "realCookieBanner.slug": "^real-cookie-banner(?:-pro)?$",
+      "realCookieBanner.version": "^([0-9]+(?:\\.[0-9]+)+)$\\;version:\\1"
+    },
+    "oss": true,
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
+    "requires": "WordPress",
+    "website": "https://devowl.io/wordpress-real-cookie-banner/"
   },
   "Real Geeks": {
     "cats": [
@@ -2142,6 +2165,7 @@
     "cats": [
       87
     ],
+    "cpe": "cpe:2.3:a:redux:gutenberg_template_library_\\&_redux_framework:*:*:*:*:*:wordpress:*:*",
     "description": "Redux Framework is a modular PHP library that allows developers to create customizable settings panels and controls for WordPress projects, providing a consistent user interface for managing options and settings.",
     "icon": "Redux Framework.svg",
     "meta": {
@@ -2482,6 +2506,17 @@
     },
     "website": "https://www.reinvigorate.net"
   },
+  "Reka UI": {
+    "cats": [
+      66
+    ],
+    "description": "Reka UI is an open-source library of accessible, unstyled user interface components for Vue.",
+    "dom": "[data-reka-collection-item], button[aria-haspopup='menu'][id^='reka-dropdown-menu-trigger-']",
+    "icon": "Reka UI.svg",
+    "oss": true,
+    "requires": "Vue.js",
+    "website": "https://reka-ui.com"
+  },
   "Rela": {
     "cats": [
       32
@@ -2634,11 +2669,9 @@
       18,
       22
     ],
-    "description": "Remix is a React framework used for server-side rendering (SSR).",
+    "description": "Remix is a full-stack JavaScript framework built on web standards.",
+    "dom": "script[type='importmap'][data-rmx-import-map]",
     "icon": "Remix.svg",
-    "implies": [
-      "React"
-    ],
     "js": {
       "__remixContext": "",
       "__remixRouteModules": "",

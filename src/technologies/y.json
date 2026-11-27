@@ -627,6 +627,7 @@
       54,
       87
     ],
+    "cpe": "cpe:2.3:a:yoast:yoast_seo:*:*:*:*:*:wordpress:*:*",
     "description": "Yoast SEO is a search engine optimization plugin for WordPress and other platforms.",
     "dom": "script[class*='yoast-schema-graph']",
     "icon": "Yoast SEO.png",
